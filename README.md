@@ -4,7 +4,7 @@ A modern, dark, minimal personal site for an AI/ML engineer. Built with **Next.j
 **React 19**, and **Tailwind CSS v4**. Features an **"Ask my AI"** chat widget (a Groq-backed
 assistant that answers questions about me) and one-tap **WhatsApp** contact.
 
-**Live site:** https://karimul.vercel.app/
+**Live site:** https://karimul.onrender.com/ (also https://karimul.vercel.app/ when Vercel serves)
 
 ## Highlights
 

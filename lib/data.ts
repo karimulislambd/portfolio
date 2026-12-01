@@ -52,7 +52,7 @@ export const projects: Project[] = [
     name: "AI Job Tracker — Full-Stack SaaS",
     blurb:
       "Track job applications on a Kanban board and let AI score your CV against each role. FastAPI + PostgreSQL backend with JWT auth, migrations, a Postgres job queue and 128 integration tests; Next.js frontend. One-click demo account.",
-    live: "https://karimul-job-tracker.vercel.app",
+    live: "https://karimul-job-tracker.onrender.com",
     code: "https://github.com/karimulislambd/ai-job-tracker",
     tags: ["FastAPI", "PostgreSQL", "Next.js", "JWT Auth", "Job Queue", "LLM"],
     accent: "#60a5fa",
