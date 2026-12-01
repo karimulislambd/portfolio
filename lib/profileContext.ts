@@ -21,7 +21,7 @@ prompt engineering, LLM evaluation). He ships end-to-end: training and
 interpreting models, then serving them as live production-style apps.
 
 # LIVE PROJECTS
-0. Study Abroad Finder (flagship, studyabroadproject.vercel.app) — a study-abroad
+0. Study Abroad Finder (flagship, study-abroad-finder.onrender.com) — a study-abroad
    platform he built and runs end to end. It lists 82,000+ master's programmes at
    30,000+ universities, imported from 51 official national registers by scheduled
    jobs, and a nightly AI pipeline reads official university pages and publishes

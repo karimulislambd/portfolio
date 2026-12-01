@@ -35,7 +35,7 @@ export const projects: Project[] = [
     name: "Study Abroad Finder — Programme Finder & Consultancy Platform",
     blurb:
       "A platform I built and run end to end: 82,000+ master's programmes at 30,000+ universities, imported from 51 official national registers and refreshed by scheduled jobs. A nightly AI pipeline reads university pages and publishes admission requirements only when a quote from the official page backs them. Consultancies get a multi-tenant workspace: Google sign-in, saved candidates, partner universities and instant Strong / Possible / Reach reports with PDF export.",
-    live: "https://studyabroadproject.vercel.app",
+    live: "https://study-abroad-finder.onrender.com",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "LLM Pipeline", "Multi-tenant SaaS", "GitHub Actions", "474 tests"],
     accent: "#34d399",
   },
