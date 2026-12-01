@@ -17,7 +17,8 @@ const metaDescription =
   "Software Engineer (AI/ML) specializing in computer vision, explainable AI, and LLM systems — with seven live projects, including the Study Abroad Finder platform, and four research publications.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://karimul.vercel.app"),
+  // The address link previews (Open Graph image) are built on: Render sets RENDER_EXTERNAL_URL; Vercel uses the default.
+  metadataBase: new URL(process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || "https://karimul.vercel.app"),
   title: `${profile.name} — ${profile.role}`,
   description: metaDescription,
   openGraph: {
