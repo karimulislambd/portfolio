@@ -16,8 +16,8 @@ export const profile = {
   summary:
     "CSE graduate (CGPA 3.90/4.00) with hands-on experience building backend services, APIs, " +
     "and database-backed data pipelines — shipping seven end-to-end systems with clean, maintainable code. " +
-    "Comfortable across the stack, from data engineering to production deployment, backed by three first-author " +
-    "AI research publications and one co-authored.",
+    "Comfortable across the stack, from data engineering to production deployment, backed by two first-author " +
+    "AI research publications, one co-authored, and a first-author journal manuscript in preparation.",
 };
 
 export type Project = {
@@ -43,7 +43,7 @@ export const projects: Project[] = [
     name: "LitePhospho — Explainable Phosphosite Predictor",
     blurb:
       "The live demo of my first-author thesis model: paste a protein sequence to predict phosphorylation sites (S/T/Y), each explained by the residues that drove it. My trained model, served via ONNX.",
-    live: "https://litephospho-demo-karimulislambd.streamlit.app/",
+    live: "https://litephospho.streamlit.app/",
     code: "https://github.com/karimulislambd/litephospho-demo",
     tags: ["Bioinformatics", "Explainable AI", "ONNX", "CNN", "Streamlit"],
     accent: "#f472b6",
@@ -103,6 +103,8 @@ export type Publication = {
   highlight: string;
   link?: string;
   linkLabel?: string;
+  /** Not published yet: listed, but left out of the publication count. */
+  inPreparation?: boolean;
 };
 
 export const publications: Publication[] = [
@@ -135,6 +137,7 @@ export const publications: Publication[] = [
       "Lightweight 1D-CNN with Integrated Gradients explainability; ONNX export for low-resource deployment; homology-aware benchmarking.",
     link: "https://doi.org/10.5281/zenodo.21290440",
     linkLabel: "DOI: 10.5281/zenodo.21290440",
+    inPreparation: true,
   },
   {
     title: "Enhanced MobileNetV1 for Autism Detection",

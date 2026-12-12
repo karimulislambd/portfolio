@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 const metaDescription =
-  "Software Engineer (AI/ML) specializing in computer vision, explainable AI, and LLM systems — with seven live projects, including the Study Abroad Finder platform, and four research publications.";
+  "Software Engineer (AI/ML) specializing in computer vision, explainable AI, and LLM systems — with seven live projects, including the Study Abroad Finder platform, and three research publications.";
 
 export const metadata: Metadata = {
   // The address link previews (Open Graph image) are built on: Render sets RENDER_EXTERNAL_URL; Vercel uses the default.

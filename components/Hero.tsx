@@ -54,7 +54,7 @@ export default function Hero() {
           <div className="mt-1 text-xs text-muted">Live projects</div>
         </div>
         <div className="tile flex flex-col justify-center p-5">
-          <div className="text-3xl font-bold accent-text">{publications.length}</div>
+          <div className="text-3xl font-bold accent-text">{publications.filter((pub) => !pub.inPreparation).length}</div>
           <div className="mt-1 text-xs text-muted">Publications</div>
         </div>
         <div className="tile col-span-2 flex flex-col justify-center p-5 sm:col-span-2">
