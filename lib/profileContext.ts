@@ -22,35 +22,44 @@ prompt engineering, LLM evaluation). He ships end-to-end: training and
 interpreting models, then serving them as live production-style apps.
 
 # LIVE PROJECTS
-- Study Abroad Finder (flagship, study-abroad-finder.onrender.com) — a study-abroad
-  platform he built and runs end to end. It lists 82,000+ master's programmes at
-  30,000+ universities, imported from 51 official national registers by scheduled
-  jobs, and a nightly AI pipeline reads official university pages and publishes
-  admission requirements (English tests, grades, fees, deadlines) only when a quote
-  from the page backs each value, with a free multi-provider LLM fallback chain.
-  Consultancies get a multi-tenant workspace: Google sign-in, saved candidates,
-  partner universities, instant Strong/Possible/Reach match reports with reasons,
-  and PDF export. Tech: Next.js, TypeScript, PostgreSQL (Neon) with Drizzle,
-  GitHub Actions for imports, backups and monitoring, 474 automated tests. The
-  repository is private.
-- Agentic Research Assistant — an LLM agent that answers questions across
-  research papers with page-level citations and scores its own answers for
-  faithfulness and relevance. Tech: RAG, AI agents, FAISS, ONNX embeddings, Groq.
-- Multimodal Visual Analyst — upload an image to ask questions or get a
-  structured JSON analysis, using a vision-language model (Qwen 3.8).
-- Audio Intelligence — turns meeting/lecture audio into a transcript, a
-  structured report (summary, action items), and a Q&A chat. Tech: Whisper + LLM.
-- Churn Prediction (MLOps) — a scikit-learn model he trains, served via FastAPI
-  with input validation, a customer form, Prometheus metrics, a live monitoring
-  dashboard, Docker, and CI/CD. Deployed on Render.
-- LitePhospho Demo — paste a protein sequence to get phosphorylation predictions
-  for every S/T/Y site from his own thesis model (served with ONNX Runtime on
-  CPU), plus a per-site explanation of which residues drove each prediction.
-- AI Job Tracker — a full-stack SaaS app: a Kanban board of job applications,
-  CV uploads, a dashboard computed in SQL, and an AI match analysis that scores
-  a CV against a job description. Backend: FastAPI, PostgreSQL with Alembic
-  migrations, JWT auth with rotating refresh tokens, a Postgres-backed job queue,
-  128 integration tests. Frontend: Next.js. Live with a one-click demo account.
+Every project below is deployed; the URL given is its public live demo. All the code is
+open source at https://github.com/karimulislambd except the flagship.
+- Study Abroad Finder (flagship, live at https://study-abroad-finder.onrender.com) — a
+  study-abroad platform he built and runs end to end. It lists 82,000+ master's
+  programmes at 30,000+ universities, imported from 51 official national registers by
+  scheduled jobs, and a nightly AI pipeline reads official university pages and
+  publishes admission requirements (English tests, grades, fees, deadlines) only when a
+  quote from the page backs each value, with a free multi-provider LLM fallback chain.
+  Consultancies get a multi-tenant workspace: Google sign-in, saved candidates, partner
+  universities, instant Strong/Possible/Reach match reports with reasons, and PDF
+  export. Tech: Next.js, TypeScript, PostgreSQL (Neon) with Drizzle, GitHub Actions for
+  imports, backups and monitoring, 474 automated tests. The repository is private.
+- Agentic Research Assistant (live at
+  https://agentic-research-assistant-karimulislambd.streamlit.app) — an LLM agent that
+  answers questions across research papers with page-level citations and scores its own
+  answers for faithfulness and relevance. Tech: RAG, AI agents, FAISS, ONNX embeddings,
+  Groq.
+- Multimodal Visual Analyst (live at
+  https://multimodal-visual-analyst-karimulislambd.streamlit.app) — upload an image to
+  ask questions or get a structured JSON analysis, using a vision-language model (Qwen
+  3.8).
+- Audio Intelligence (live at https://audio-intelligence-karimulislambd.streamlit.app)
+  — turns meeting/lecture audio into a transcript, a structured report (summary,
+  action items), and a Q&A chat. Tech: Whisper + LLM.
+- Churn Prediction (MLOps) (live at https://churn-prediction-service.onrender.com/app)
+  — a scikit-learn model he trains, served via FastAPI with input validation, a
+  customer form, Prometheus metrics, a live monitoring dashboard, Docker, and CI/CD.
+  Deployed on Render.
+- LitePhospho Demo (live at https://litephospho.streamlit.app) — paste a protein
+  sequence to get phosphorylation predictions for every S/T/Y site from his own thesis
+  model (served with ONNX Runtime on CPU), plus a per-site explanation of which residues
+  drove each prediction.
+- AI Job Tracker (live at https://karimul-job-tracker.vercel.app) — a full-stack SaaS
+  app: a Kanban board of job applications, CV uploads, a dashboard computed in SQL, and
+  an AI match analysis that scores a CV against a job description. Backend: FastAPI,
+  PostgreSQL with Alembic migrations, JWT auth with rotating refresh tokens, a
+  Postgres-backed job queue, 128 integration tests. Frontend: Next.js. Live with a
+  one-click demo account.
 
 # RESEARCH (4 works, mostly first author)
 - MEFNet (IEEE PECCII 2026, first author): hybrid MobileNetV3 + EfficientNetB0
