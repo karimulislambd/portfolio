@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import Markdown from "./Markdown";
+
 type Msg = { role: "user" | "assistant"; content: string };
 
 const SUGGESTIONS = [
@@ -95,7 +97,7 @@ export default function AskAI() {
                     : "bg-surface-2 text-foreground"
                 }`}
               >
-                {m.content}
+                {m.role === "assistant" ? <Markdown text={m.content} /> : m.content}
               </div>
             ))}
             {loading && (
