@@ -8,7 +8,7 @@ import type { ReactNode } from "react";
  */
 
 const INLINE =
-  /(\*\*[^*\n]+\*\*|__[^_\n]+__|`[^`\n]+`|\[[^\]\n]+\]\([^)\s]+\)|(?<![*\w])\*[^*\n]+\*(?![*\w])|(?<![_\w])_[^_\n]+_(?![_\w]))/;
+  /(\*\*[^*\n]+\*\*|__[^_\n]+__|`[^`\n]+`|\[[^\]\n]+\]\([^)\s]+\)|(?<![*\w])\*[^*\n]+\*(?![*\w])|(?<![_\w])_[^_\n]+_(?![_\w])|https?:\/\/[^\s<>()[\]]*[\w/#-])/;
 
 function isSafeHref(href: string) {
   return /^(https?:\/\/|mailto:)/i.test(href);
@@ -32,6 +32,18 @@ function inline(text: string, keyBase: string): ReactNode[] {
         <code key={key} className="rounded bg-black/10 px-1 py-0.5 text-[0.85em] dark:bg-white/10">
           {token.slice(1, -1)}
         </code>
+      );
+    } else if (token.startsWith("http")) {
+      out.push(
+        <a
+          key={key}
+          href={token}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="break-all underline underline-offset-2 hover:text-accent"
+        >
+          {token.replace(/^https?:\/\//, "")}
+        </a>
       );
     } else if (token.startsWith("[")) {
       const split = token.indexOf("](");
